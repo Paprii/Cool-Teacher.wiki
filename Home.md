@@ -1,1 +1,2 @@
-Welcome to the Cool-Teacher wiki!
+Welcome to the Cool-Teachers wiki!
+Hello Chemistry-laboratory-students.
